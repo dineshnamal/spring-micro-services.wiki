@@ -1,0 +1,11 @@
+Welcome to the spring-micro-services wiki!
+
+This project bulds more than seven micro services , the port configurations are as follows
+
+* Config Service - 8081,8082
+* Spring Cloud Config Server - 8888
+* Currency-Exchange-Service - 8000 8100 8200 8300
+* Currency Conversion Service - 8200 8201 8202 8203
+* Netflix Eureka Naming Server - 8761
+* API Gateway - 8083
+* Zipkin Distributed Tracing - 9000
